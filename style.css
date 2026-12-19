@@ -1,0 +1,468 @@
+body {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    background-color: #120e09;
+    color: #f3efe6;
+}
+
+
+.btn {
+    border-radius: 50px;
+    height: 52px;
+    border: none;
+    font-weight: 600;
+    font-size: medium;
+    padding: 0 25px;
+    background: linear-gradient(135deg, #FFD700, #D4AF37);
+    color: #1a1205;
+    text-transform: uppercase;
+    transition: 0.3s;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #ffdf33, #e5be3e);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(212, 175, 55, 0.5);
+}
+
+
+.headerContainer {
+    background-color: #5E430E;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    border-bottom: 2px solid #D4AF37;
+}
+
+.header {
+    min-height: 110px; 
+    background-color: #5E430E;
+    color: #D4AF37;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 80px;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.logo img {
+    height: 85px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+    transform: scale(1.05);
+}
+
+.headerLinks {
+    width: 55%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+}
+
+.headerLinks a {
+    text-decoration: none;
+    color: #e6d5c3;
+    padding: 10px 18px;
+    border-radius: 50px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.headerLinks a:hover {
+    background-color: #D4AF37;
+    color: #1a1205;
+}
+/* END HEADER  */
+
+/* LANDING PAGE  */
+.landingPageContainer {
+    background: linear-gradient(to bottom, #5E430E, #2c1e05);
+    border-radius: 0 0 80px 80px;
+    padding-bottom: 50px;
+}
+
+.landingPage {
+    display: flex;
+    background-color: transparent;
+    color: #f3efe6;
+    padding: 60px 50px;
+    max-width: 1300px;
+    margin: auto;
+    align-items: center;
+}
+
+.landingPage .slogan {
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 48px;
+    color: #FFD700;
+    text-shadow: 0 2px 10px rgba(255, 215, 0, 0.3);
+    margin-bottom: 20px;
+}
+
+.landingPage .welcome {
+    font-size: large;
+    color: #D4AF37;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.landingPage .description {
+    color: #d1c7bd;
+    width: 90%;
+    font-weight: 400;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+.searchBar {
+    position: relative;
+    margin-top: 50px;
+}
+
+.searchBar input {
+    border-radius: 50px;
+    border: 2px solid #D4AF37;
+    outline: none;
+    width: 55%;
+    height: 52px;
+    font-size: medium;
+    padding-left: 25px;
+    background-color: #1a1205;
+    color: #fff;
+}
+
+.searchBar input::placeholder {
+    color: #8c7a65;
+}
+
+.searchBar .searchBtn {
+    position: absolute;
+    left: calc(55% - 150px);
+    top: 0;
+}
+
+.leftSide {
+    flex: 7;
+}
+
+.imageContainer {
+    flex: 5;
+}
+
+.imageContainer img {
+    width: 100%;
+    border-radius: 20px;
+    border: 3px solid #D4AF37;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+/* END LANDING PAGE  */
+
+/* TRENDING GAMES */
+.trendingContainer {
+    margin: auto;
+    max-width: 1300px;
+    margin-top: 100px;
+    padding: 0 20px;
+}
+
+.trendingHeader, .mostHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 30px;
+}
+
+.trendingHeader h1, .mostHeader h1, .categoryHeader h1 {
+    margin: 0;
+    color: #fff;
+    font-size: 32px;
+}
+
+.trendingContainer span, .mostContainer span, .categoryHeader span {
+    text-transform: uppercase;
+    color: #D4AF37;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.trendingCard, .mostCards, .categoryCards {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.trendingCard .card {
+    position: relative;
+    width: calc(25% - 15px);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+.trendingCard .card:hover {
+    transform: translateY(-8px);
+}
+
+.trendingCard .card img {
+    width: 100%;
+    display: block;
+    border-radius: 20px;
+}
+
+.trendingCard .card .cardInfo {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(94, 67, 14, 0.95);
+    backdrop-filter: blur(5px);
+    border-top: 1px solid #D4AF37;
+    border-radius: 0 0 20px 20px;
+    padding: 15px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.trendingCard .card .cardName {
+    padding: 0 20px;
+}
+
+.trendingCard .cardName h3 {
+    margin: 0;
+    color: #fff;
+    font-size: 18px;
+}
+
+.trendingCard .cardName p {
+    color: #D4AF37;
+    margin: 0 0 5px 0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.trendingCard .cardInfo .icon img {
+    width: 40px;
+    transition: 0.3s;
+}
+
+.trendingCard .cardInfo .icon {
+    margin-right: 20px;
+}
+
+.trendingCard .cardInfo img:hover {
+    transform: scale(1.2);
+}
+/* END TRENDING GAMES */
+
+/* MOST PLAYED  */
+.mostContainer {
+    background-color: #261907;
+    border: 1px solid #5E430E;
+    margin-top: 120px;
+    padding: 60px 40px;
+    border-radius: 60px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+.mostCards .card {
+    background: #1a1205;
+    border: 1px solid #5E430E;
+    border-radius: 20px;
+    padding: 15px;
+    width: calc(16.66% - 15px);
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.mostCards .card:hover {
+    border-color: #D4AF37;
+    transform: translateY(-5px);
+}
+
+.cardImg img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.mostCards .cardInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.mostCards .cardInfo .genre {
+    margin: 0;
+    color: #D4AF37;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.mostCards .cardInfo .cardName {
+    margin: 5px 0 15px 0;
+    color: #fff;
+    font-size: 15px;
+}
+
+.mostCards .cardInfo .btn {
+    height: 38px;
+    padding: 0 15px;
+    font-size: 12px;
+}
+
+.mostContainer .mostPlayed, .category {
+    max-width: 1300px;
+    margin: auto;
+}
+/* END MOST PLAYED  */
+
+/* CATEGORY GAMES  */
+.categoryContainer {
+    margin-top: 120px;
+    padding: 0 20px;
+}
+
+.category .categoryHeader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.categoryCards {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.category .card {
+    background: #5E430E;
+    border-radius: 20px;
+    overflow: hidden;
+    width: calc(20% - 15px);
+    transition: 0.3s;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.category .card:hover {
+    transform: scale(1.05);
+    border-color: #D4AF37;
+    box-shadow: 0 10px 25px rgba(212, 175, 55, 0.2);
+}
+
+.category .card .genre {
+    background-color: #5E430E;
+    text-align: center;
+    color: #FFD700;
+    padding: 15px 0;
+    font-size: large;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.category .card .cardImg img {
+    width: 100%;
+    display: block;
+    border-radius: 0 0 20px 20px;
+}
+/* END CATEGORY GAMES  */
+
+/* FORM  */
+.formContainer {
+    display: flex;
+    padding: 80px 20px;
+    margin: auto;
+    justify-content: center;
+    max-width: 1300px;
+}
+
+.formContainer form {
+    background-color: #1a1205;
+    border: 2px solid #5E430E;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    width: 450px;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+}
+
+.formContainer form h2 {
+    color: #FFD700;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.formContainer form input, 
+.formContainer textarea {
+    outline: none;
+    border: 1px solid #5E430E;
+    padding-left: 20px;
+    font-size: medium;
+    background-color: #120e09;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.formContainer form input:focus, 
+.formContainer textarea:focus {
+    border-color: #D4AF37;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+}
+
+.formContainer input {
+    height: 50px;
+    border-radius: 50px;
+    margin-bottom: 15px;
+}
+
+.formContainer textarea {
+    border-radius: 20px;
+    padding-top: 15px;
+    resize: none;
+    margin-bottom: 15px;
+}
+
+.footerContainer {
+    background-color: #5E430E;
+    height: 120px;
+    border-radius: 60px 60px 0 0;
+    margin-top: 120px;
+    display: flex;
+    align-items: center;
+    border-top: 2px solid #D4AF37;
+}
+
+.footer {
+    max-width: 1300px;
+    margin: auto;
+    text-align: center;
+    color: #f3efe6;
+    font-weight: 500;
+    font-size: 15px;
+}
